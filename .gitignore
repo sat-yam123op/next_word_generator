@@ -1,0 +1,23 @@
+# venv
+venv/
+.env/
+
+# python cache
+__pycache__/
+*.pyc
+
+# streamlit cache
+.streamlit/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# large model files (optional — if >100MB)
+# next_word_model.pt
+
+# kaggle / notebook
+.ipynb_checkpoints/
+
+# vscode
+.vscode/
